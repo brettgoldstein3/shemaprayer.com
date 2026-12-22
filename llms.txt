@@ -10,6 +10,6 @@
 
 ## Help and policies
 
-- [Contact](https://shemaprayer.com/contact/): Support through TestFlight.
+- [Contact](https://shemaprayer.com/contact/): Email support, privacy requests and TestFlight feedback.
 - [Privacy](https://shemaprayer.com/privacy/): Website, beta and optional sharing controls.
 - [Website terms](https://shemaprayer.com/terms/): Website use and beta availability.
