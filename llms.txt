@@ -1,15 +1,15 @@
 # Shema
 
-> Shema is an iPhone app for Jewish prayer, Torah stories, sleep meditations and daily reflection. Its TestFlight beta is listed under the earlier name Margin: Prayer & Meditation.
+> Shema is an iPhone app for Jewish prayer, Torah stories, sleep meditations and daily reflection. The iPhone beta is currently closed to new testers.
 
 ## App and beta
 
-- [Shema](https://shemaprayer.com/): App overview and iPhone beta invitation.
+- [Shema](https://shemaprayer.com/): App overview and iPhone beta availability.
 - [About](https://shemaprayer.com/about/): Daily readings, illustrated verses and audio.
-- [FAQ](https://shemaprayer.com/faq/): Installation, language options and beta updates.
+- [FAQ](https://shemaprayer.com/faq/): Availability, language options and beta updates.
 
 ## Help and policies
 
 - [Contact](https://shemaprayer.com/contact/): Email support, privacy requests and TestFlight feedback.
-- [Privacy](https://shemaprayer.com/privacy/): Website, beta and optional sharing controls.
+- [Privacy](https://shemaprayer.com/privacy/): Website, app and optional sharing controls.
 - [Website terms](https://shemaprayer.com/terms/): Website use and beta availability.
