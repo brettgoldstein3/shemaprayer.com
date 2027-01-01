@@ -30,9 +30,9 @@
 <nav aria-label="Main"><a href="/about/">About</a><a href="/faq/">FAQ</a></nav></header>
 <main class="reading" id="main">
 <h1>Privacy at Shema</h1>
-<p class="date">Updated December 25, 2026</p>
+<p class="date">Updated December 31, 2026</p>
 <p>This policy covers the standalone Shema app (Shema: Jewish Meditation) and shemaprayer.com. It also covers the earlier Shema beta listed in TestFlight as Margin: Prayer &amp; Meditation. The controls described here are for standalone Shema 1.1 and later. Earlier builds may have different features and settings.</p>
-<p>You can use Shema without creating an account. Shema sends reports about how the app is used, and these start on when you first open it. You can turn them off at any time in <strong>Me → Privacy</strong>. What you read, listen to, practice or save can reveal your religious interests or practices.</p>
+<p>You can use Shema without creating an account. In <strong>Me → Privacy</strong>, you can see which usage reports are on and turn them off. The initial settings depend on your version. What you read, listen to, practice or save can reveal your religious interests or practices.</p>
 <h2>What stays on your device</h2>
 <p>Shema stores preferences, your chosen city, favorites, notes, highlights, practice history and listening progress on your device. Recommendations use local preferences and activity. Device backups may include these records. Your device schedules reminders, which you can turn off in Me or in iOS Settings.</p>
 <h2>Loading content</h2>
@@ -41,10 +41,15 @@
 <p>The events map uses Apple Maps. Apple receives requests for the area you view and for the public addresses of some events, under its own privacy terms. If you tap the location button on the map, Shema asks for permission to use your location while you use the app. It uses your location to show where you are and center the map, which also loads that area from Apple. Shema does not store your location, send it to our servers or include it in reports. You can use the map without it and change the permission in iOS Settings.</p>
 <p>Even with reporting off, services that deliver content receive your IP address and the requested file or web address.</p>
 <h2>Usage reporting</h2>
-<p>Analytics, audio rankings, and listening and activity totals start on when you first open Shema, and include the steps of setup. If you update from an earlier version and have no saved choice, they start on after the update. Help choose future posters starts off, and is used only if you turn it on.</p>
+<h3>Versions with four separate switches</h3>
+<p>Share app analytics, Help rank audio, Share listening and activity totals and Help choose future posters each start off on a fresh install. Turn on only the reports you want. You can use the app with all four off. Each switch works independently.</p>
+<p>When upgrading from a combined switch, Shema turns off analytics, audio rankings and activity totals because earlier settings could have been automatic. Your separate poster choice carries over. If you turn on both app analytics and poster feedback, PostHog also receives general poster actions without artwork IDs.</p>
+<h3>Earlier versions with a combined analytics and ranking switch</h3>
+<p>In versions with automatic reporting, analytics, audio rankings, and listening and activity totals start on when you first open Shema, and include the steps of setup. If you update from an earlier version and have no saved choice, they start on after the update. Help choose future posters starts off, and is used only if you turn it on.</p>
 <p>You can turn reporting off or on at any time in <strong>Me → Privacy</strong>. The first switch controls analytics and audio rankings together, and turning it off turns off everything below it. While it is on, you can turn either of the other two choices on or off.</p>
-<h3>Share analytics &amp; help rank audio</h3>
+<h3>Share app analytics</h3>
 <p>We use PostHog to understand how people use Shema and where features fail. Reports can include the app version, platform, time, screens visited, actions taken and failures involving playback, downloads, reminders or saving posters. They can show that a breathwork or candle gazing session started, finished or stopped, but not which breathwork exercise it was. A screenshot action can include the screen name. The event does not include the screenshot itself. A random installation identifier links these events to the same installation and can survive reinstallation through the device keychain.</p>
+<h3>Help rank audio</h3>
 <p>To rank popular audio, Shema also sends Convex the ID of a completed recording. The app counts each recording at most once per installation per day, using UTC. Listeners see combined results.</p>
 <h3>Share listening &amp; activity totals</h3>
 <p>This choice helps us understand which content people use and where playback fails. Reports can include visits, practice activity, plays, progress, favorites and errors, including for prayers, breathwork, candle gazing and previews. They can specify the tradition, recording, breathwork exercise or other item, type of activity and time period. A one-use receipt helps prevent duplicate counts if the app retries a report.</p>
@@ -55,7 +60,7 @@
 <p>You choose when to copy content, save artwork to Photos or share through another app such as Messages or Instagram. Shema requests permission to add images to Photos when needed. You can also add an event to your calendar, where you review the entry before saving it.</p>
 <p>Some links open other services, such as a synagogue’s website, Sefaria or Apple Maps. Content you share or open elsewhere is subject to the receiving service’s privacy practices.</p>
 <h2>Turning off reporting and deleting data</h2>
-<p>Turning off a choice stops future reports for that choice. Turning off analytics also disables both additional options, clears queued reports and resets the analytics identifier. Shema remembers that you turned it off when the app updates. If you delete and reinstall Shema, reporting starts on again, and the same identifier can continue unless you turned analytics off before deleting the app.</p>
+<p>Turning off a choice stops future reports for that choice. Turning off analytics clears queued analytics reports and resets the analytics identifier. On versions with four switches, turn each choice off separately. On those with a combined switch, turning it off also disables the other reports. After reinstalling, the four-switch version starts with all reports off. Earlier versions with automatic reporting can start reporting again. An identifier stored in the keychain may survive reinstallation.</p>
 <p>Shema can queue listening and activity totals on your device for up to seven days to retry failed submissions. This limit applies only to that queue. Previously submitted reports, combined counts and service logs may remain longer. We may be unable to identify your contribution to a combined count.</p>
 <p>Deleting the app removes its local app data. Backups, keychain items and images saved to Photos may remain. Deleting the app does not erase reports already sent to us, our service providers or Apple. Contact us below to ask about retained data or request deletion.</p>
 <h2>Visiting this website</h2>
